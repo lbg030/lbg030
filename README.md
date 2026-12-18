@@ -9,7 +9,7 @@
 
 | Venue | Paper | Links |
 | :-- | :-- | :-- |
-| **IJCAI&nbsp;2025** <sub>Oral</sub> | Online 3D Gaussian Splatting Modeling with Novel View Selection <sub>·&nbsp;1st&nbsp;author</sub> | [Paper](https://doi.org/10.24963/ijcai.2025/148) · [arXiv](https://arxiv.org/abs/2508.14014) · [Code](https://github.com/lbg030/MVS-GS) |
+| **IJCAI&nbsp;2025** | Online 3D Gaussian Splatting Modeling with Novel View Selection <sub>·&nbsp;1st&nbsp;author</sub> | [Paper](https://doi.org/10.24963/ijcai.2025/148) · [arXiv](https://arxiv.org/abs/2508.14014) · [Code](https://github.com/lbg030/MVS-GS) |
 | **IEEE&nbsp;Access&nbsp;2025** | MVS-GS: High-Quality 3D Gaussian Splatting Mapping via Online Multi-View Stereo <sub>·&nbsp;1st&nbsp;author</sub> | [Paper](https://doi.org/10.1109/ACCESS.2025.3583156) · [arXiv](https://arxiv.org/abs/2412.19130) · [Code](https://github.com/lbg030/MVS-GS) |
 | **Electronics&nbsp;2025** | Stereo-GS: Online 3D Gaussian Splatting Mapping Using Stereo Depth Estimation <sub>·&nbsp;co&#8209;1st&nbsp;author</sub> | [Paper](https://www.mdpi.com/2079-9292/14/22/4436) · [Code](https://github.com/lbg030/Stereo-GS) |
 | **IEEE&nbsp;TMM** <sub>to&nbsp;appear</sub> | M2Depth: Unifying Monocular Depth Foundation Priors with Multi-View Stereo <sub>·&nbsp;1st&nbsp;author</sub> | [arXiv](https://arxiv.org/abs/2608.20788) · Code&nbsp;soon |
