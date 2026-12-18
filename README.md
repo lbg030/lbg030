@@ -1,103 +1,18 @@
-# 👋 Hi, I'm Byeonggwon Lee
+## Byeonggwon Lee
 
-🚀 **3D Vision / SLAM / Gaussian Splatting Researcher**
-I design geometry-aware learning systems that reconstruct the world in 3D from visual data.
+**3D Vision Researcher at [KETI](https://www.keti.re.kr/)** — *turning images into geometry.*<br>
+3D Reconstruction · 3D Gaussian Splatting · Multi-View Stereo · Depth Estimation · SLAM
 
----
+[Portfolio](https://lbg030.github.io/) · [Google Scholar](https://scholar.google.co.kr/citations?user=VLyJXToAAAAJ) · [LinkedIn](https://www.linkedin.com/in/byeonggwon-lee-3a2b5133b/) · [Email](mailto:lee971009@naver.com)
 
-## 🔥 Highlights
+### Publications
 
-* 🏆 IJCAI 2025 Oral (1st Author)
-* 📄 Multiple publications in 3D Vision & Reconstruction
-* 🧾 Patents Filed
-* 🧑‍⚖️ Reviewer — Pattern Recognition, CASE
+| Venue | Paper | Links |
+| :-- | :-- | :-- |
+| **IJCAI 2025** <sub>Oral</sub> | Online 3D Gaussian Splatting Modeling with Novel View Selection <sub>· 1st author</sub> | [arXiv](https://arxiv.org/abs/2508.14014) · [Code](https://github.com/lbg030/MVS-GS) |
+| **IEEE Access 2025** | MVS-GS: High-Quality 3D Gaussian Splatting Mapping via Online Multi-View Stereo <sub>· 1st author</sub> | [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11050405) · [arXiv](https://arxiv.org/abs/2412.19130) · [Code](https://github.com/lbg030/MVS-GS) |
+| **Electronics 2025** | Stereo-GS: Online 3D Gaussian Splatting Mapping Using Stereo Depth Estimation <sub>· co-1st author</sub> | [Paper](https://www.mdpi.com/2079-9292/14/22/4436) · [Code](https://github.com/lbg030/Stereo-GS) |
+| *Under review* | M2Depth: Unifying Monocular Depth Foundation Priors with Multi-View Stereo <sub>· 1st author</sub> | [arXiv](https://arxiv.org/abs/2608.20788) · Code soon |
 
----
-
-## 🧠 About
-
-* 🎓 M.S. @ Dongguk University (AiR Lab)
-* 🔬 Focus: 3D Reconstruction, Depth Estimation, SLAM, Gaussian Splatting
-* 💼 Interested in: Robotics, Digital Twin, Autonomous Systems
-
----
-
-## 🧩 What I Build
-
-* Geometry-aware 3D reconstruction systems
-* Real-time capable neural rendering pipelines
-* Robust depth estimation & refinement frameworks
-
----
-
-## 🚀 Projects
-
-### 🌍 MVS-GS / Online 3D Gaussian Splatting Modeling with Novel View Selection
-
-*(IJCAI 2025 Oral + IEEE Access 2025)*
-
-* Active view selection for efficient reconstruction
-* MVS-guided geometric initialization
-* Neural rendering with geometric consistency
-
-👉 [Repository](https://github.com/lbg030/MVS-GS)
-
----
-
-### 🚁 Stereo-GS
-
-*(MDPI Electronics 2025)*
-
-* Stereo depth driven Gaussian Splatting
-* Online 3D mapping pipeline
-
-👉 [Repository](https://github.com/lbg030/Stereo-GS)
-
----
-
-### 🔥 M2Depth *(Under Review at IEEE Transactions on Multimedia)*
-
-* Multi-view guided monocular depth refinement
-* Geometry-consistent depth learning
-
-👉 Code coming soon
-
----
-
-## 🛠️ Tech
-
-PyTorch · OpenCV · CUDA · Gaussian Splatting · MVS · NeRF · SLAM · ROS · Linux
-
----
-
-## 📄 Publications
-
-* IJCAI 2025 (Oral)
-  *Online 3D Gaussian Splatting Modeling with Novel View Selection*
-
-* IEEE Access 2025
-  *MVS-GS: Multi-view Stereo guided Gaussian Splatting*
-
-* Electronics 2025
-  *Stereo-GS*
-
-* Under Review
-  *M2Depth* — IEEE Transactions on Multimedia
-
----
-
-## 🧑‍⚖️ Academic Service
-
-* Reviewer, Pattern Recognition
-* Reviewer, International Conference on Automation Science and Engineering (CASE)
-
----
-
-## 📫 Contact
-
-* [Email](mailto:lee971009@naver.com)
-* [LinkedIn](https://www.linkedin.com/in/byeonggwon-lee-3a2b5133b/)
-* [Google Scholar](https://scholar.google.co.kr/citations?user=VLyJXToAAAAJ&hl=ko)
-* [Portfolio](https://lbg030.github.io/)
-
----
+<sub>**Background** M.S. CS & AI, Dongguk University (2026, advisor Prof. Soohwan Song) · B.S. Software Engineering, Hanyang University ERICA · 2D CV researcher, RTM AI (2022–2024)<br>
+**Service** Reviewer for *Pattern Recognition* and *IEEE CASE*</sub>
